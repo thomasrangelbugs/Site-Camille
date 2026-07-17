@@ -1,41 +1,58 @@
-﻿# OUSE LASH CLINIC
+# OUSE Lash Clinic
 
-> Site institucional para clinica de estetica premium em Lajeado-RS.
+Landing page responsiva para clínica de estética em Lajeado/RS, com serviços, identidade premium, SEO e chamadas para WhatsApp e Instagram.
 
-## Sobre o projeto
+## Estado do projeto
 
-Landing page institucional da OUSE LASH CLINIC, clinica de estetica em Lajeado-RS. Apresenta servicos de cilios, unhas e cuidados faciais com visual premium, CTAs para WhatsApp, SEO otimizado, meta tags Open Graph e Schema.org LocalBusiness para indexacao.
+Aplicação web estática executada no navegador. O repositório não define etapa de instalação nem de compilação, salvo quando indicado abaixo.
 
-## Funcionalidades principais
+## Funcionalidades
 
-- Landing page responsiva com identidade premium
-- Apresentacao de servicos de cilios, unhas e estetica facial
-- CTAs diretos para WhatsApp e Instagram
-- SEO com meta tags, Open Graph e JSON-LD
-- Tipografia Playfair Display + Manrope
+- Apresentação de serviços
+- CTAs de contato
+- Layout responsivo
+- Open Graph
+- JSON-LD LocalBusiness
+- Navegação e interações em JavaScript
 
-## Tecnologias utilizadas
+## Tecnologias
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
-- Schema.org
-- Netlify
 
-## Como executar
+## Estrutura principal
 
-Abra index.html no navegador.
+- `index.html — conteúdo e metadados`
+- `style.css — layout`
+- `script.js — interações`
+- `logo.png e camille.png — identidade`
+- `_redirects e netlify.toml — Netlify`
 
-## Deploy / Demonstracao
+## Executar localmente
 
-Publique a pasta raiz no Netlify.
+Não há dependências de pacote nem comando de build registrado para este projeto. Abra `index.html` em um navegador moderno.
 
-## Repositorio
+## Como usar
 
-[github.com/thomasrangelbugs/ouse-lash-clinic-website](https://github.com/thomasrangelbugs/ouse-lash-clinic-website)
+- Revise textos, preços, contatos e links sociais antes de publicar.
+- Teste CTAs em desktop e celular.
 
-## Autor
+## Testes
 
-**Thomas Rangel Bugs**
+Não foi identificado script de teste automatizado. Valide manualmente os fluxos descritos em **Como usar**, em desktop e em viewport móvel.
 
-Desenvolvido para portfolio, estudo e pratica de desenvolvimento web/mobile.
+## Publicação
+
+- O `netlify.toml` publica `.` sem build.
+- Preserve `_redirects` na publicação.
+
+## Limitações e segurança
+
+- Site institucional sem painel administrativo.
+- CTAs encaminham a serviços externos.
+- Confirme consentimento e política de privacidade se coletar dados.
+
+## Repositório
+
+[redobrai-del/thomas-projetos](https://github.com/redobrai-del/thomas-projetos)
