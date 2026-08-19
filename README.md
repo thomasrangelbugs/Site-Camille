@@ -1,4 +1,4 @@
-# OUSE Lash Clinic
+﻿# OUSE Lash Clinic
 
 Landing page responsiva para clínica de estética em Lajeado/RS, com serviços, identidade premium, SEO e chamadas para WhatsApp e Instagram.
 
@@ -53,6 +53,15 @@ Não foi identificado script de teste automatizado. Valide manualmente os fluxos
 - CTAs encaminham a serviços externos.
 - Confirme consentimento e política de privacidade se coletar dados.
 
+
+## Requisitos
+
+- Navegador moderno (Chrome, Edge, Firefox ou Safari atualizado)
+- Conexão com a internet apenas para recursos externos integrados, quando aplicável
 ## Repositório
 
-[redobrai-del/thomas-projetos](https://github.com/redobrai-del/thomas-projetos)
+[thomasrangelbugs/ouse-lash-clinic-website](https://github.com/thomasrangelbugs/ouse-lash-clinic-website)
+
+## Autor
+
+**Thomas Rangel Bugs** — [github.com/thomasrangelbugs](https://github.com/thomasrangelbugs)
